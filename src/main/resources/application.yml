@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: taskforge
+
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/
+      database: taskforge
+
+server:
+  port: 8080
+
+logging:
+  level:
+    org.springframework: INFO
+    com.miempresa: DEBUG
